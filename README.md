@@ -152,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/0367-valid-perfect-square) |
 | [2826-sorting-three-groups](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/2826-sorting-three-groups) |
@@ -381,4 +382,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/0207-course-schedule) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
