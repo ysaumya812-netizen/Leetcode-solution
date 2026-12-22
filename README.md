@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [3330-find-the-original-typed-string-i](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/3330-find-the-original-typed-string-i) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Math
 |  |
 | ------- |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/0389-find-the-difference) |
 | [1200-minimum-absolute-difference](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/1200-minimum-absolute-difference) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -298,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/0392-is-subsequence) |
 | [0876-middle-of-the-linked-list](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/0876-middle-of-the-linked-list) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/ysaumya812-netizen/Leetcode-solution/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Recursion
 |  |
 | ------- |
